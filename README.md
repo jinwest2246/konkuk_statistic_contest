@@ -23,4 +23,4 @@ https://github.com/AOE-Data/AlOE
 
 - 참고 문헌: Felten E, Raj M, Seamans (2021) occupational, attificial intelligence: dataset and its potential uses. Strategic Management Joumal 4기12):2195-2217
 
-- 2번 파일은 코드 이해를 돕기 위한 보고서 파일입니다.
+- 1번 파일은 코드 이해를 돕기 위한 보고서 파일입니다.
